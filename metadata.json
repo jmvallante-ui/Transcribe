@@ -1,0 +1,5 @@
+{
+  "name": "Audio Transcriber Pro",
+  "description": "An application to transcribe large audio files with speaker separation using the Gemini API. It processes audio in chunks to handle large files efficiently.",
+  "requestFramePermissions": []
+}
